@@ -71,5 +71,8 @@
     "eslint-plugin-react": "7.32.2",
     "eslint-plugin-react-hooks": "4.6.0",
     "prettier": "2.8.7"
+  },
+  "optionalDependencies": {
+    "material-kit-2-react": "github:acilcrew/react-template#ded9e18a5cabb183dd9f761a33a279b7da8d9b89"
   }
 }
